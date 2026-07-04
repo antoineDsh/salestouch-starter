@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Offer"
+  short_description: "Research and structure a clear offer."
+  default_prompt: "Help me create or refine an offer with online research, local context, positioning, personas, competitors, and qualification rules."

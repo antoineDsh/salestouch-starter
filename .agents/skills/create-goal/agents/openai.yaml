@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Goal"
+  short_description: "Create a quantified prospecting goal from a revenue target."
+  default_prompt: "Help me create a quantified prospecting goal with revenue target, pricing mix, funnel assumptions, daily outreach volume, and review cadence."

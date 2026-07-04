@@ -1,0 +1,4 @@
+interface:
+  display_name: "SalesTouch Outreach Runner"
+  short_description: "Run a safe SalesTouch LinkedIn outreach batch"
+  default_prompt: "Use $salestouch-outreach-runner to process eligible SalesTouch outreach sends from the local database."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SalesTouch Reply Handler"
+  short_description: "Triage and handle SalesTouch LinkedIn replies"
+  default_prompt: "Use $salestouch-reply-handler to process LinkedIn conversations waiting for SalesTouch replies one by one."

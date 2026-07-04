@@ -1,0 +1,4 @@
+interface:
+  display_name: "SalesTouch Import"
+  short_description: "Generic SalesTouch prospect import workflow."
+  default_prompt: "Use $salestouch-import to import this prospect source into SalesTouch and verify the counts."

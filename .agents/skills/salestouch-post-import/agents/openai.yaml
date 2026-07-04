@@ -1,0 +1,4 @@
+interface:
+  display_name: "SalesTouch LinkedIn Post Import"
+  short_description: "Import LinkedIn post commenters and reactors into SalesTouch."
+  default_prompt: "Use $salestouch-post-import to import leads from this LinkedIn post into SalesTouch."
